@@ -38,7 +38,6 @@ Shipping SaaS, automating workflows, and building Agentic AI systems
 - 🎓 **[MeetShikkha AI](https://meetshikkha-ai.vercel.app/)** — Bangla-first AI academic assistant aligned with the national curriculum
 - 🌍 **[Nomadly](https://nomadly-stay.vercel.app/)** — Connecting remote workers with work-friendly stays
 - 🦞 **[FreshGerium](https://github.com/OrbGenix/FreshGerium-ERP-Platform)** — Smart ERP for modern business operations
-- 🤖 **[AI Customer Support](https://github.com/hossainchisty/Django-AI-Customer-Support)** — RAG-based customer support & knowledge retrieval system
 - 🏡 **[EveryGreen Real Estate](https://github.com/hossainchisty/EveryGreen-Real-Estate)** — Scalable real-estate marketplace platform
 - 🧘 **[ZenSauna Booking](https://github.com/hossainchisty/ZenSauna-Booking-Platform)** — Wellness & booking infrastructure
 - 🚴 **[Go Velo](https://github.com/hossainchisty/Go-Velo-Bike-Rental-Platform)** — Sustainable mobility platform

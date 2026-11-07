@@ -1,5 +1,5 @@
 # Hi, I'm Hossain 👋  
-**Full-Stack Developer • SaaS Builder • Indie Hacker**  
+**Full-Stack Developer • AI Product Engineer • Tech Entrepreneur**  
 
 Shipping SaaS, automating workflows, and building Agentic AI systems
 
